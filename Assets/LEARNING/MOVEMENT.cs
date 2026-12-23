@@ -2,7 +2,8 @@ using UnityEngine;
 
 public class MOVEMENT : MonoBehaviour
 {
-   
+    public float moveSpeed = 5f;
+    public float jumpHeight = 5f;
     void Start()
     {
         Debug.Log("My first game!");
@@ -11,6 +12,8 @@ public class MOVEMENT : MonoBehaviour
     
     void Update()
     {
-        transform.Translate(0, 0, 3 * Time.deltaTime);
+        transform.Translate(
+            
+            Vector3.forward * moveSpeed * Time.deltaTime);
     }
 }
